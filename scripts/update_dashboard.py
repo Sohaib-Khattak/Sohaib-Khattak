@@ -91,6 +91,10 @@ def categorize_repo(repo: dict) -> str:
     if name == USERNAME.lower():
         return "profile"
 
+    # Explicit portfolio / web app check before broad keyword matches
+    if "portfolio" in name or "dashboard" in name or "call-designer" in name:
+        return "web"
+
     # Social media & AI automation skills / agent systems
     if any(
         k in text
