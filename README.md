@@ -1,11 +1,11 @@
 <h1 align="center">
-  <img width="40%" src="https://media0.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+  <img width="40%" src="https://media0.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Sohaib Khattak Banner">
 </h1>
 
 <h1 align="center">Sohaib Khattak</h1>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Python+Developer+%7C+AI+Enthusiast;Agentic+AI+%7C+Robotics+Engineering;Data+Analytics+%7C+PowerBI+Expert;Agentic+Systems;Automation+Specialist;Data+Engineering"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=Python+Developer+%7C+AI+Engineer;Agentic+AI+%7C+Robotics+Engineering;Social+Media+%26+Workflow+Automation;MCP+Servers+%7C+Claude+Skills+%7C+n8n;Data+Analytics+%7C+PowerBI+Expert"></a>
 </p>
 
 <p align="center">
@@ -18,10 +18,67 @@
   📱 <a href="tel:+923259086590">+92 325 9086590</a> &nbsp;|&nbsp;
   💬 <a href="https://wa.me/923259086590">WhatsApp</a> &nbsp;|&nbsp;
   📧 <a href="mailto:sohaibktk.9058@gmail.com">sohaibktk.9058@gmail.com</a> &nbsp;|&nbsp;
-  💼 <a href="https://www.linkedin.com/in/sohaib-khattak-b50497304/">LinkedIn</a>
+  💼 <a href="https://www.linkedin.com/in/sohaib-khattak-b50497304/">LinkedIn</a> &nbsp;|&nbsp;
+  🌐 <a href="https://sohaib-khattak-portfolio.vercel.app">Portfolio</a>
 </p>
 
+---
+
+### 📊 Live GitHub Dashboard
+
+<!-- START_STATS -->
+<p align="center">
+  <img src="./assets/dashboard.svg" alt="Live GitHub Dashboard for Sohaib-Khattak" width="100%">
+</p>
+<!-- END_STATS -->
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph">
+</p>
+
+---
+
+### ⚡ Latest Activity (Real-Time)
+
+<!-- START_ACTIVITY -->
+_Syncing live activity from GitHub Actions…_
+<!-- END_ACTIVITY -->
+
+---
+
+### 🚀 Featured: Social Media Automation Skill Suites
+
+<p align="center">
+  <a href="https://github.com/Sohaib-Khattak/youtube-automation-skills"><img src="https://img.shields.io/badge/YouTube-11%20Skills-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Automation Skills"></a>
+  <a href="https://github.com/Sohaib-Khattak/instagram-automation-skills"><img src="https://img.shields.io/badge/Instagram-13%20Skills-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Automation Skills"></a>
+  <a href="https://github.com/Sohaib-Khattak/tiktok-automation-skills"><img src="https://img.shields.io/badge/TikTok-8%20Skills-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok Automation Skills"></a>
+  <a href="https://github.com/Sohaib-Khattak/facebook-automation-skills"><img src="https://img.shields.io/badge/Facebook-8%20Skills-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Automation Skills"></a>
+</p>
+
+---
+
+### 📌 All Projects Dashboard (Auto-Updated)
+
+> Every public repository below is automatically fetched, categorized, and updated hourly by GitHub Actions — new work shows up here automatically.
+
+<!-- START_REPOS -->
+_Syncing live repositories from GitHub Actions…_
+<!-- END_REPOS -->
+
 <br>
+
+<details>
+<summary><strong>🎓 Featured Internship Breakdown — Internee.pk (Generative AI)</strong></summary>
+
+> Repo: [Internee-GenerativeAI-Chatbot-Internship](https://github.com/Sohaib-Khattak/Internee-GenerativeAI-Chatbot-Internship)
+- **[Task 1 — AI Personalized Learning Assistant](https://github.com/Sohaib-Khattak/Internee-GenerativeAI-Chatbot-Internship/tree/main/task-1-ai-personalized-learning-assistant)** — Next.js + Firebase + DeepSeek v4, adaptive AI-driven learning platform
+- **[Task 2 — AI Resume Evaluator](https://github.com/Sohaib-Khattak/Internee-GenerativeAI-Chatbot-Internship/tree/main/task-2-ai-resume-evaluator)** — Flask app with 40+ tests, spec-driven build, deployed on Render
+
+</details>
+
+---
+
+### 🛠️ Tech Stack
 
 <div align="center">
   <img src="https://img.shields.io/badge/-Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white">
@@ -85,19 +142,7 @@
   <img src="https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white">
 </div>
 
-<br>
-
-### 📊 Statistics
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg">
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sohaib-Khattak&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS">
-</p>
-
-<br>
+---
 
 ### 🚀 What I Work On
 - 🧠 **Agentic AI & Automation** — building AI agents, MCP servers, and n8n-powered automation pipelines
@@ -187,30 +232,10 @@ This combination — agents + automation + data — is where I want to build my 
 **Automation & Strategy**
 `Agentic AI Automation (n8n)` `Workflow Automation` `Strategic Thinking` `Data Ethics` `Market Opportunity Analysis` `Team Building`
 
-### 📌 Projects
-
-**🎓 Internee.pk — Generative AI Internship**
-> Repo: [Internee-GenerativeAI-Chatbot-Internship](https://github.com/Sohaib-Khattak/Internee-GenerativeAI-Chatbot-Internship)
-- **[Task 1 — AI Personalized Learning Assistant](https://github.com/Sohaib-Khattak/Internee-GenerativeAI-Chatbot-Internship/tree/main/task-1-ai-personalized-learning-assistant)** — Next.js + Firebase + DeepSeek v4, adaptive AI-driven learning platform
-- **[Task 2 — AI Resume Evaluator](https://github.com/Sohaib-Khattak/Internee-GenerativeAI-Chatbot-Internship/tree/main/task-2-ai-resume-evaluator)** — Flask app with 40+ tests, spec-driven build, deployed on Render
-
-**🗂️ Other Repositories**
-- **[Multiverse Insights Hub](https://github.com/Sohaib-Khattak/multiverse-insights-hub)** — React + TypeScript + Supabase, data-driven insights dashboard
-- **[AI Call Designer](https://github.com/Sohaib-Khattak/ai-call-designer)** — React + TypeScript + Supabase + Vitest, AI call-flow design tool
-- **[Khattak Automation Hub](https://github.com/Sohaib-Khattak/khattak-automation-hub)** — n8n workflows for AI, data & business automation
-- **[Learn-Log](https://github.com/Sohaib-Khattak/Learn-Log)** — ML notebooks (home price regression, unsupervised learning for functional data)
-- **[SKILLS](https://github.com/Sohaib-Khattak/SKILLS)** — Centralized skill files for AI agents across multiple domains
-- **[Agentic-AI-Documentary-](https://github.com/Sohaib-Khattak/Agentic-AI-Documentary-)** — Knowledge hub documenting CLI-based autonomous agent systems
-- **[sohaib-khattak-portfolio](https://github.com/Sohaib-Khattak/sohaib-khattak-portfolio)** — Personal portfolio website (HTML)
-- **[mcp-server-toolkit](https://github.com/Sohaib-Khattak/mcp-server-toolkit)** — Curated MCP server configs (time, web search, filesystem, fetch, sequential-thinking, memory) for AI agent tool access, compatible with Claude Desktop, Claude Code, Cursor & more
-- **[CodeAlpha-Robotics-Internship-](https://github.com/Sohaib-Khattak/CodeAlpha-Robotics-Internship-)** — Robotics internship tasks at CodeAlpha
-- **[OpenClaw-workspace](https://github.com/Sohaib-Khattak/OpenClaw-workspace)** — OpenClaw workspace/config
-- **[Bellezone-Commerce-AI](https://github.com/Sohaib-Khattak/Bellezone-Commerce-AI)** — AI-powered e-commerce project
-- **[scholarship-ai-agent](https://github.com/Sohaib-Khattak/scholarship-ai-agent)** — AI agent for scholarship-related assistance
-
 ### 🌐 Connect
 <p align="center">
   <a href="https://www.linkedin.com/in/sohaib-khattak-b50497304/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:sohaibktk.9058@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://wa.me/923259086590"><img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+  <a href="https://sohaib-khattak-portfolio.vercel.app"><img src="https://img.shields.io/badge/-Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white"></a>
 </p>
