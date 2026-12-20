@@ -53,7 +53,7 @@
   <img src="https://komarev.com/ghpvc/?username=Sohaib-Khattak&style=for-the-badge&color=10B981&label=Profile+Views" alt="Profile Views">
 </p>
 
-<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 20, 2026 02:41 PM PKT</strong></sub></p>
+<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 20, 2026 02:46 PM PKT</strong></sub></p>
 <!-- END_STATS -->
 
 <p align="center">
@@ -90,7 +90,39 @@
 > Every public repository below is automatically fetched, categorized, and refreshed hourly by GitHub Actions — new work shows up here automatically.
 
 <!-- START_REPOS -->
-_Syncing live repositories from GitHub Actions…_
+#### 🤖 AI Agents, Automation & Skills (11)
+
+| Repository | Focus | Lang | ⭐ | License | Updated |
+| --- | --- | --- | ---: | :---: | :---: |
+| [**SKILLS**](https://github.com/Sohaib-Khattak/SKILLS) | A centralized repository containing skill files created for AI agents across multiple d… | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
+| [**scholarship-ai-agent**](https://github.com/Sohaib-Khattak/scholarship-ai-agent) | An AI-powered automation system that collects active scholarships, internships, and res… | `JavaScript` | 1 | `MIT` | Dec 20, 2026 |
+| [**OpenClaw-workspace**](https://github.com/Sohaib-Khattak/OpenClaw-workspace) | A centralized workspace repository for storing, organizing, and managing all resources… | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
+| [**mcp-server-toolkit**](https://github.com/Sohaib-Khattak/mcp-server-toolkit) | MCP server configurations and tool definitions for AI agent tool access | `Docs` | 1 | `MIT` | Dec 20, 2026 |
+| [**khattak-automation-hub**](https://github.com/Sohaib-Khattak/khattak-automation-hub) | This Repository only for n8n workflows/automation and projects | `Docs` | 1 | `MIT` | Dec 20, 2026 |
+| [**Bellezone-Commerce-AI**](https://github.com/Sohaib-Khattak/Bellezone-Commerce-AI) | AI-powered social commerce business operating system with autonomous agents, GPT integr… | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
+| [**Agentic-AI-Documentary-**](https://github.com/Sohaib-Khattak/Agentic-AI-Documentary-) | Agentic AI Documentary Repository is a structured knowledge hub dedicated to documentin… | `Docs` | 1 | `MIT` | Dec 20, 2026 |
+| [**youtube-automation-skills**](https://github.com/Sohaib-Khattak/youtube-automation-skills) | 11 AI agent skills for YouTube automation: script writing with 21 hook formulas, title… | `Python` | 0 | `MIT` | Dec 20, 2026 |
+| [**tiktok-automation-skills**](https://github.com/Sohaib-Khattak/tiktok-automation-skills) | 8 AI agent skills for TikTok marketing and automation: 3-second hook scripting, caption… | `Python` | 0 | `MIT` | Dec 20, 2026 |
+| [**instagram-automation-skills**](https://github.com/Sohaib-Khattak/instagram-automation-skills) | 13 AI agent skills for Instagram automation: Reels hook scripting and beat sheets, vira… | `Python` | 0 | `MIT` | Dec 20, 2026 |
+| [**facebook-automation-skills**](https://github.com/Sohaib-Khattak/facebook-automation-skills) | 8 AI agent skills for Facebook Pages marketing and automation: punchy Page posts, hook… | `Python` | 0 | `MIT` | Dec 20, 2026 |
+
+#### 🧠 AI / ML, Research & Internships (5)
+
+| Repository | Focus | Lang | ⭐ | License | Updated |
+| --- | --- | --- | ---: | :---: | :---: |
+| [**UniShield-MultiAgent-Forgery-Detection-FYP**](https://github.com/Sohaib-Khattak/UniShield-MultiAgent-Forgery-Detection-FYP) | 🔍 Development and research repository for UniShield, an adaptive multi-agent system lev… | `Jupyter Notebook` | 0 | `MIT` | Dec 20, 2026 |
+| [**Learn-Log**](https://github.com/Sohaib-Khattak/Learn-Log) | Learning log, Jupyter notebooks, and Computer Science study notes by Sohaib Khattak. | `Jupyter Notebook` | 1 | `MIT` | Dec 20, 2026 |
+| [**Internee-GenerativeAI-Chatbot-Internship**](https://github.com/Sohaib-Khattak/Internee-GenerativeAI-Chatbot-Internship) | Generative AI internship projects at Internee.pk — building AI-powered tools including… | `Python` | 1 | `MIT` | Dec 20, 2026 |
+| [**Huawei-Cloud-Certified-Developer-Associate-HCCDA--AI**](https://github.com/Sohaib-Khattak/Huawei-Cloud-Certified-Developer-Associate-HCCDA--AI) | This repository contains my personal notes, hands-on lab files, practice code, and stud… | `Jupyter Notebook` | 0 | `MIT` | Dec 20, 2026 |
+| [**CodeAlpha-Robotics-Internship-**](https://github.com/Sohaib-Khattak/CodeAlpha-Robotics-Internship-) | Robotics & Automation internship projects for CodeAlpha — covering research, robotic ar… | `Docs` | 1 | `MIT` | Dec 20, 2026 |
+
+#### 🌐 Web Apps & Portfolio (3)
+
+| Repository | Focus | Lang | ⭐ | License | Updated |
+| --- | --- | --- | ---: | :---: | :---: |
+| [**sohaib-khattak-portfolio**](https://github.com/Sohaib-Khattak/sohaib-khattak-portfolio) | Personal portfolio of Sohaib Khattak — AI Engineer specializing in intelligent automati… | `HTML` | 1 | `MIT` | Dec 20, 2026 |
+| [**multiverse-insights-hub**](https://github.com/Sohaib-Khattak/multiverse-insights-hub) | Multiverse Dashboard — interactive insights and analytics web app built with React, Typ… | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
+| [**ai-call-designer**](https://github.com/Sohaib-Khattak/ai-call-designer) | AI call flow designer and web interface built with React, TypeScript, Vite, and Tailwin… | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
 <!-- END_REPOS -->
 
 <br />
