@@ -112,12 +112,12 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Public%20Projects-19-06B6D4?style=for-the-badge&logo=github" alt="Public Projects">
-  <img src="https://img.shields.io/badge/Total%20Stars-14-FBBF24?style=for-the-badge&logo=github" alt="Total Stars">
+  <img src="https://img.shields.io/badge/Total%20Stars-15-FBBF24?style=for-the-badge&logo=github" alt="Total Stars">
   <img src="https://img.shields.io/github/followers/Sohaib-Khattak?style=for-the-badge&color=8B5CF6&label=Followers" alt="Followers">
   <img src="https://komarev.com/ghpvc/?username=Sohaib-Khattak&style=for-the-badge&color=10B981&label=Profile+Views" alt="Profile Views">
 </p>
 
-<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 27, 2026 01:16 PM PKT</strong></sub></p>
+<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 27, 2026 08:52 PM PKT</strong></sub></p>
 <!-- END_STATS -->
 
 <p align="center">
@@ -129,14 +129,14 @@
 ## ⚡ Latest Activity (Real-Time)
 
 <!-- START_ACTIVITY -->
+- ⚡ Pushed **1 commit** to [**UniShield-MultiAgent-Forgery-Detection-FYP**](https://github.com/Sohaib-Khattak/UniShield-MultiAgent-Forgery-Detection-FYP) *(Dec 27, 2026)*
+- 💬 Opened issue [#1](https://github.com/Sohaib-Khattak/UniShield-MultiAgent-Forgery-Detection-FYP/issues/1) in [**UniShield-MultiAgent-Forgery-Detection-FYP**](https://github.com/Sohaib-Khattak/UniShield-MultiAgent-Forgery-Detection-FYP) — *Dec 27, 2026*
 - ⚡ Pushed **1 commit** to [**Sohaib-Khattak**](https://github.com/Sohaib-Khattak/Sohaib-Khattak) *(Dec 20, 2026)*
 - ⚡ Pushed **1 commit** to [**UniShield-MultiAgent-Forgery-Detection-FYP**](https://github.com/Sohaib-Khattak/UniShield-MultiAgent-Forgery-Detection-FYP) *(Dec 20, 2026)*
 - ⚡ Pushed **1 commit** to [**OpenClaw-workspace**](https://github.com/Sohaib-Khattak/OpenClaw-workspace) *(Dec 20, 2026)*
 - ⚡ Pushed **1 commit** to [**Agentic-AI-Documentary-**](https://github.com/Sohaib-Khattak/Agentic-AI-Documentary-) *(Dec 20, 2026)*
 - ⚡ Pushed **1 commit** to [**sohaib-khattak-portfolio**](https://github.com/Sohaib-Khattak/sohaib-khattak-portfolio) *(Dec 20, 2026)*
 - ⚡ Pushed **1 commit** to [**SKILLS**](https://github.com/Sohaib-Khattak/SKILLS) *(Dec 20, 2026)*
-- ⚡ Pushed **1 commit** to [**mcp-server-toolkit**](https://github.com/Sohaib-Khattak/mcp-server-toolkit) *(Dec 20, 2026)*
-- ⚡ Pushed **1 commit** to [**Learn-Log**](https://github.com/Sohaib-Khattak/Learn-Log) *(Dec 20, 2026)*
 <!-- END_ACTIVITY -->
 
 ---
@@ -177,7 +177,7 @@
 
 | Repository | Focus | Lang | ⭐ | License | Updated |
 | --- | --- | --- | ---: | :---: | :---: |
-| [**UniShield-MultiAgent-Forgery-Detection-FYP**](https://github.com/Sohaib-Khattak/UniShield-MultiAgent-Forgery-Detection-FYP) | 🔍 Development and research repository for UniShield, an adaptive multi-agent system lev… | `Jupyter Notebook` | 0 | `MIT` | Dec 20, 2026 |
+| [**UniShield-MultiAgent-Forgery-Detection-FYP**](https://github.com/Sohaib-Khattak/UniShield-MultiAgent-Forgery-Detection-FYP) | 🔍 Development and research repository for UniShield, an adaptive multi-agent system lev… | `Docs` | 1 | `MIT` | Dec 27, 2026 |
 | [**Learn-Log**](https://github.com/Sohaib-Khattak/Learn-Log) | Learning log, Jupyter notebooks, and Computer Science study notes by Sohaib Khattak. | `Jupyter Notebook` | 1 | `MIT` | Dec 20, 2026 |
 | [**Internee-GenerativeAI-Chatbot-Internship**](https://github.com/Sohaib-Khattak/Internee-GenerativeAI-Chatbot-Internship) | Generative AI internship projects at Internee.pk — building AI-powered tools including… | `Python` | 1 | `MIT` | Dec 20, 2026 |
 | [**Huawei-Cloud-Certified-Developer-Associate-HCCDA--AI**](https://github.com/Sohaib-Khattak/Huawei-Cloud-Certified-Developer-Associate-HCCDA--AI) | This repository contains my personal notes, hands-on lab files, practice code, and stud… | `Jupyter Notebook` | 0 | `MIT` | Dec 20, 2026 |
