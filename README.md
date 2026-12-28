@@ -117,7 +117,7 @@
   <img src="https://komarev.com/ghpvc/?username=Sohaib-Khattak&style=for-the-badge&color=10B981&label=Profile+Views" alt="Profile Views">
 </p>
 
-<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 28, 2026 01:23 AM PKT</strong></sub></p>
+<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 28, 2026 05:37 AM PKT</strong></sub></p>
 <!-- END_STATS -->
 
 <p align="center">
@@ -161,6 +161,7 @@
 
 | Repository | Focus | Lang | ⭐ | License | Updated |
 | --- | --- | --- | ---: | :---: | :---: |
+| [**tiktok-automation-skills**](https://github.com/Sohaib-Khattak/tiktok-automation-skills) | 8 AI agent skills for TikTok marketing and automation: 3-second hook scripting, caption… | `Python` | 0 | `MIT` | Dec 27, 2026 |
 | [**facebook-automation-skills**](https://github.com/Sohaib-Khattak/facebook-automation-skills) | 8 AI agent skills for Facebook Pages marketing and automation: punchy Page posts, hook… | `Python` | 0 | `MIT` | Dec 27, 2026 |
 | [**SKILLS**](https://github.com/Sohaib-Khattak/SKILLS) | A centralized repository containing skill files created for AI agents across multiple d… | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
 | [**scholarship-ai-agent**](https://github.com/Sohaib-Khattak/scholarship-ai-agent) | An AI-powered automation system that collects active scholarships, internships, and res… | `JavaScript` | 1 | `MIT` | Dec 20, 2026 |
@@ -170,7 +171,6 @@
 | [**Bellezone-Commerce-AI**](https://github.com/Sohaib-Khattak/Bellezone-Commerce-AI) | AI-powered social commerce business operating system with autonomous agents, GPT integr… | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
 | [**Agentic-AI-Documentary-**](https://github.com/Sohaib-Khattak/Agentic-AI-Documentary-) | Agentic AI Documentary Repository is a structured knowledge hub dedicated to documentin… | `Docs` | 1 | `MIT` | Dec 20, 2026 |
 | [**youtube-automation-skills**](https://github.com/Sohaib-Khattak/youtube-automation-skills) | 11 AI agent skills for YouTube automation: script writing with 21 hook formulas, title… | `Python` | 0 | `MIT` | Dec 20, 2026 |
-| [**tiktok-automation-skills**](https://github.com/Sohaib-Khattak/tiktok-automation-skills) | 8 AI agent skills for TikTok marketing and automation: 3-second hook scripting, caption… | `Python` | 0 | `MIT` | Dec 20, 2026 |
 | [**instagram-automation-skills**](https://github.com/Sohaib-Khattak/instagram-automation-skills) | 13 AI agent skills for Instagram automation: Reels hook scripting and beat sheets, vira… | `Python` | 0 | `MIT` | Dec 20, 2026 |
 
 #### 🧠 AI / ML, Research & Internships (5)
