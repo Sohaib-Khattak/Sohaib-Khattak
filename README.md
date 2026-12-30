@@ -194,6 +194,27 @@
 
 <br />
 
+<details open>
+<summary><strong>🎓 Featured AI Project — Scholarship AI Agent (Tommy)</strong></summary>
+
+<br />
+
+<a href="https://github.com/Sohaib-Khattak/scholarship-ai-agent">
+  <img src="https://raw.githubusercontent.com/Sohaib-Khattak/scholarship-ai-agent/main/assets/banner.jpg" alt="Scholarship AI Agent Banner" width="100%" />
+</a>
+
+> Repository: [**scholarship-ai-agent**](https://github.com/Sohaib-Khattak/scholarship-ai-agent) — Multi-agent AI system that discovers, validates, formats, and publishes global scholarships, fellowships, and internships to WhatsApp Groups (**Find Scholarships | Global Hub**).
+
+| Component | Stack | Highlight |
+| :--- | :--- | :--- |
+| **4 AI Agents (Tommy)** | Google Gemini · Cheerio · Node.js | Discovery, deadline/scam validation, structured WhatsApp formatting & 7-day reminders |
+| **WhatsApp Automation** | whatsapp-web.js · Chromium Dockerfile | Live in-dashboard QR login, group picker & auto-reconnect |
+| **Control Dashboard** | Next.js 14 · Tailwind · Zustand · Supabase | Review queue, editable WhatsApp preview, sources manager & audit logs (14/14 tests passing) |
+
+</details>
+
+<br />
+
 <details>
 <summary><strong>🎓 Featured Internship Breakdown — Internee.pk (Generative AI)</strong></summary>
 
