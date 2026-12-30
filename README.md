@@ -117,7 +117,7 @@
   <img src="https://komarev.com/ghpvc/?username=Sohaib-Khattak&style=for-the-badge&color=10B981&label=Profile+Views" alt="Profile Views">
 </p>
 
-<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 30, 2026 08:47 PM PKT</strong></sub></p>
+<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 31, 2026 01:15 AM PKT</strong></sub></p>
 <!-- END_STATS -->
 
 <p align="center">
@@ -161,10 +161,10 @@
 
 | Repository | Focus | Lang | ⭐ | License | Updated |
 | --- | --- | --- | ---: | :---: | :---: |
+| [**scholarship-ai-agent**](https://github.com/Sohaib-Khattak/scholarship-ai-agent) | An AI-powered automation system that collects active scholarships, internships, and res… | `JavaScript` | 1 | `MIT` | Dec 30, 2026 |
 | [**tiktok-automation-skills**](https://github.com/Sohaib-Khattak/tiktok-automation-skills) | 8 AI agent skills for TikTok marketing and automation: 3-second hook scripting, caption… | `Python` | 0 | `MIT` | Dec 27, 2026 |
 | [**facebook-automation-skills**](https://github.com/Sohaib-Khattak/facebook-automation-skills) | 8 AI agent skills for Facebook Pages marketing and automation: punchy Page posts, hook… | `Python` | 0 | `MIT` | Dec 27, 2026 |
 | [**SKILLS**](https://github.com/Sohaib-Khattak/SKILLS) | A centralized repository containing skill files created for AI agents across multiple d… | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
-| [**scholarship-ai-agent**](https://github.com/Sohaib-Khattak/scholarship-ai-agent) | An AI-powered automation system that collects active scholarships, internships, and res… | `JavaScript` | 1 | `MIT` | Dec 20, 2026 |
 | [**OpenClaw-workspace**](https://github.com/Sohaib-Khattak/OpenClaw-workspace) | A centralized workspace repository for storing, organizing, and managing all resources… | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
 | [**mcp-server-toolkit**](https://github.com/Sohaib-Khattak/mcp-server-toolkit) | MCP server configurations and tool definitions for AI agent tool access | `Docs` | 1 | `MIT` | Dec 20, 2026 |
 | [**khattak-automation-hub**](https://github.com/Sohaib-Khattak/khattak-automation-hub) | This Repository only for n8n workflows/automation and projects | `Docs` | 1 | `MIT` | Dec 20, 2026 |
