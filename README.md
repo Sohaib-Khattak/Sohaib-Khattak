@@ -203,7 +203,7 @@
   <img src="https://raw.githubusercontent.com/Sohaib-Khattak/scholarship-ai-agent/main/assets/banner.jpg" alt="Scholarship AI Agent Banner" width="100%" />
 </a>
 
-> Repository: [**scholarship-ai-agent**](https://github.com/Sohaib-Khattak/scholarship-ai-agent) — Multi-agent AI system that discovers, validates, formats, and publishes global scholarships, fellowships, and internships to WhatsApp Groups (**Find Scholarships | Global Hub**).
+> Repository: [**scholarship-ai-agent**](https://github.com/Sohaib-Khattak/scholarship-ai-agent) · Live App: [**scholarship-ai-agent.vercel.app**](https://scholarship-ai-agent.vercel.app) — Multi-agent AI system that discovers, validates, formats, and publishes global scholarships, fellowships, and internships to WhatsApp Groups (**Find Scholarships | Global Hub**).
 
 | Component | Stack | Highlight |
 | :--- | :--- | :--- |
