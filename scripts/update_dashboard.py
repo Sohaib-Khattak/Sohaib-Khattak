@@ -240,17 +240,24 @@ def build_activity_md(events: list[dict]) -> str:
 
 
 def build_repo_table(repos: list[dict]) -> str:
-    header = "| Repository | Focus | Lang | ⭐ | License | Updated |\n| --- | --- | --- | ---: | :---: | :---: |"
+    header = "| Repository | Focus | Live | Lang | ⭐ | License | Updated |\n| --- | --- | :---: | --- | ---: | :---: | :---: |"
     rows = [header]
     for r in repos:
         name = r["name"]
         url = r["html_url"]
-        desc = escape_cell(truncate(r.get("description") or "No description provided.", 88))
+        desc = escape_cell(truncate(r.get("description") or "No description provided.", 82))
+        homepage = (r.get("homepage") or "").strip()
+        if homepage and not homepage.startswith("http"):
+            homepage = f"https://{homepage}"
+        if homepage and "github.com/Sohaib-Khattak/" not in homepage:
+            live = f"[🚀 Live]({homepage})"
+        else:
+            live = "—"
         lang = r.get("language") or "Docs"
         stars = r.get("stargazers_count", 0)
         lic = (r.get("license") or {}).get("spdx_id") or "—"
         updated = short_date(r.get("pushed_at") or r.get("updated_at"))
-        rows.append(f"| [**{name}**]({url}) | {desc} | `{lang}` | {stars} | `{lic}` | {updated} |")
+        rows.append(f"| [**{name}**]({url}) | {desc} | {live} | `{lang}` | {stars} | `{lic}` | {updated} |")
     return "\n".join(rows)
 
 
