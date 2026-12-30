@@ -179,7 +179,7 @@
 | --- | --- | :---: | --- | ---: | :---: | :---: |
 | [**UniShield-MultiAgent-Forgery-Detection-FYP**](https://github.com/Sohaib-Khattak/UniShield-MultiAgent-Forgery-Detection-FYP) | 🔍 Development and research repository for UniShield, an adaptive multi-agent syst… | — | `Docs` | 1 | `MIT` | Dec 27, 2026 |
 | [**Learn-Log**](https://github.com/Sohaib-Khattak/Learn-Log) | Learning log, Jupyter notebooks, and Computer Science study notes by Sohaib Khatt… | — | `Jupyter Notebook` | 1 | `MIT` | Dec 20, 2026 |
-| [**Internee-GenerativeAI-Chatbot-Internship**](https://github.com/Sohaib-Khattak/Internee-GenerativeAI-Chatbot-Internship) | Generative AI internship projects at Internee.pk — building AI-powered tools incl… | [🚀 Live](https://ai-personalized-learning-assistant-flax.vercel.app) | `Python` | 1 | `MIT` | Dec 20, 2026 |
+| [**Internee-GenerativeAI-Chatbot-Internship**](https://github.com/Sohaib-Khattak/Internee-GenerativeAI-Chatbot-Internship) | Generative AI internship projects at Internee.pk — building AI-powered tools incl… | — | `Python` | 1 | `MIT` | Dec 20, 2026 |
 | [**Huawei-Cloud-Certified-Developer-Associate-HCCDA--AI**](https://github.com/Sohaib-Khattak/Huawei-Cloud-Certified-Developer-Associate-HCCDA--AI) | This repository contains my personal notes, hands-on lab files, practice code, an… | — | `Jupyter Notebook` | 0 | `MIT` | Dec 20, 2026 |
 | [**CodeAlpha-Robotics-Internship-**](https://github.com/Sohaib-Khattak/CodeAlpha-Robotics-Internship-) | Robotics & Automation internship projects for CodeAlpha — covering research, robo… | — | `Docs` | 1 | `MIT` | Dec 20, 2026 |
 
