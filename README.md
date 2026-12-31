@@ -112,12 +112,12 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Public%20Projects-19-06B6D4?style=for-the-badge&logo=github" alt="Public Projects">
-  <img src="https://img.shields.io/badge/Total%20Stars-15-FBBF24?style=for-the-badge&logo=github" alt="Total Stars">
+  <img src="https://img.shields.io/badge/Total%20Stars-16-FBBF24?style=for-the-badge&logo=github" alt="Total Stars">
   <img src="https://img.shields.io/github/followers/Sohaib-Khattak?style=for-the-badge&color=8B5CF6&label=Followers" alt="Followers">
   <img src="https://komarev.com/ghpvc/?username=Sohaib-Khattak&style=for-the-badge&color=10B981&label=Profile+Views" alt="Profile Views">
 </p>
 
-<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 31, 2026 11:25 PM PKT</strong></sub></p>
+<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Jan 01, 2027 04:59 AM PKT</strong></sub></p>
 <!-- END_STATS -->
 
 <p align="center">
@@ -170,7 +170,7 @@
 | [**khattak-automation-hub**](https://github.com/Sohaib-Khattak/khattak-automation-hub) | This Repository only for n8n workflows/automation and projects | — | `Docs` | 1 | `MIT` | Dec 20, 2026 |
 | [**Bellezone-Commerce-AI**](https://github.com/Sohaib-Khattak/Bellezone-Commerce-AI) | AI-powered social commerce business operating system with autonomous agents, GPT… | — | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
 | [**Agentic-AI-Documentary-**](https://github.com/Sohaib-Khattak/Agentic-AI-Documentary-) | Agentic AI Documentary Repository is a structured knowledge hub dedicated to docu… | — | `Docs` | 1 | `MIT` | Dec 20, 2026 |
-| [**youtube-automation-skills**](https://github.com/Sohaib-Khattak/youtube-automation-skills) | 11 AI agent skills for YouTube automation: script writing with 21 hook formulas,… | — | `Python` | 0 | `MIT` | Dec 20, 2026 |
+| [**youtube-automation-skills**](https://github.com/Sohaib-Khattak/youtube-automation-skills) | 11 AI agent skills for YouTube automation: script writing with 21 hook formulas,… | — | `Python` | 1 | `MIT` | Dec 20, 2026 |
 | [**instagram-automation-skills**](https://github.com/Sohaib-Khattak/instagram-automation-skills) | 13 AI agent skills for Instagram automation: Reels hook scripting and beat sheets… | — | `Python` | 0 | `MIT` | Dec 20, 2026 |
 
 #### 🧠 AI / ML, Research & Internships (5)
