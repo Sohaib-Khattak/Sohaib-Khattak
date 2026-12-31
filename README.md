@@ -117,7 +117,7 @@
   <img src="https://komarev.com/ghpvc/?username=Sohaib-Khattak&style=for-the-badge&color=10B981&label=Profile+Views" alt="Profile Views">
 </p>
 
-<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 31, 2026 07:11 AM PKT</strong></sub></p>
+<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 31, 2026 03:15 PM PKT</strong></sub></p>
 <!-- END_STATS -->
 
 <p align="center">
@@ -187,7 +187,7 @@
 
 | Repository | Focus | Live | Lang | ⭐ | License | Updated |
 | --- | --- | :---: | --- | ---: | :---: | :---: |
-| [**sohaib-khattak-portfolio**](https://github.com/Sohaib-Khattak/sohaib-khattak-portfolio) | Personal portfolio of Sohaib Khattak — AI Engineer specializing in intelligent au… | [🚀 Live](https://sohaib-khattak-portfolio.vercel.app) | `HTML` | 1 | `MIT` | Dec 30, 2026 |
+| [**sohaib-khattak-portfolio**](https://github.com/Sohaib-Khattak/sohaib-khattak-portfolio) | Personal portfolio of Sohaib Khattak — AI Engineer specializing in intelligent au… | [🚀 Live](https://sohaib-khattak-portfolio.vercel.app) | `HTML` | 1 | `MIT` | Dec 31, 2026 |
 | [**multiverse-insights-hub**](https://github.com/Sohaib-Khattak/multiverse-insights-hub) | Multiverse Dashboard — interactive insights and analytics web app built with Reac… | — | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
 | [**ai-call-designer**](https://github.com/Sohaib-Khattak/ai-call-designer) | AI call flow designer and web interface built with React, TypeScript, Vite, and T… | — | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
 <!-- END_REPOS -->
