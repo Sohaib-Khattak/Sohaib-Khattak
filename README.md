@@ -117,7 +117,7 @@
   <img src="https://komarev.com/ghpvc/?username=Sohaib-Khattak&style=for-the-badge&color=10B981&label=Profile+Views" alt="Profile Views">
 </p>
 
-<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 31, 2026 03:15 PM PKT</strong></sub></p>
+<p align="center"><sub>Auto-synced hourly via GitHub Actions · Last updated: <strong>Dec 31, 2026 11:25 PM PKT</strong></sub></p>
 <!-- END_STATS -->
 
 <p align="center">
@@ -161,7 +161,7 @@
 
 | Repository | Focus | Live | Lang | ⭐ | License | Updated |
 | --- | --- | :---: | --- | ---: | :---: | :---: |
-| [**scholarship-ai-agent**](https://github.com/Sohaib-Khattak/scholarship-ai-agent) | An AI-powered automation system that collects active scholarships, internships, a… | [🚀 Live](https://scholarship-ai-agent.vercel.app) | `JavaScript` | 1 | `MIT` | Dec 30, 2026 |
+| [**scholarship-ai-agent**](https://github.com/Sohaib-Khattak/scholarship-ai-agent) | An AI-powered automation system that collects active scholarships, internships, a… | [🚀 Live](https://scholarship-ai-agent.vercel.app) | `JavaScript` | 1 | `MIT` | Dec 31, 2026 |
 | [**tiktok-automation-skills**](https://github.com/Sohaib-Khattak/tiktok-automation-skills) | 8 AI agent skills for TikTok marketing and automation: 3-second hook scripting, c… | — | `Python` | 0 | `MIT` | Dec 27, 2026 |
 | [**facebook-automation-skills**](https://github.com/Sohaib-Khattak/facebook-automation-skills) | 8 AI agent skills for Facebook Pages marketing and automation: punchy Page posts,… | — | `Python` | 0 | `MIT` | Dec 27, 2026 |
 | [**SKILLS**](https://github.com/Sohaib-Khattak/SKILLS) | A centralized repository containing skill files created for AI agents across mult… | — | `TypeScript` | 1 | `MIT` | Dec 20, 2026 |
